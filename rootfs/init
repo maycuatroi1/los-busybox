@@ -1,0 +1,12 @@
+#!/bin/sh
+echo "Start BUILD ROOTFS, Hello Cac thanh Nien"
+mount -t proc none /proc
+mount -t sysfs none /sys
+mount -t devtmpfs none /dev
+
+ls -lh /bin/busybox /bin/ls /bin/cat
+
+echo "Boot Xong roi"
+
+exec setsid cttyhack /bin/sh
+
